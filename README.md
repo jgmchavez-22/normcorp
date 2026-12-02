@@ -1,8 +1,7 @@
 # normcorp
 
 [![CI](https://github.com/jgmchavez-22/normcorp/actions/workflows/ci.yml/badge.svg)](https://github.com/jgmchavez-22/normcorp/actions)
-[![PyPI version](https://img.shields.io/pypi/v/normcorp.svg)](https://pypi.org/project/normcorp/)
-[![Python](https://img.shields.io/badge/Python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 
@@ -64,10 +63,10 @@ Data engineering consensus is unambiguous: **always exhaust strict, deterministi
 
 ```bash
 # Core library and CLI (zero external dependencies)
-pip install normcorp
+pip install git+https://github.com/jgmchavez-22/normcorp.git
 
 # With Excel export support
-pip install normcorp[excel]
+pip install "normcorp[excel] @ git+https://github.com/jgmchavez-22/normcorp.git"
 ```
 
 ---
